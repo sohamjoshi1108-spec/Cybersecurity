@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CyberShield - a student cyber security awareness and risk assessment toolkit.">
+  <title>CyberShield | Cyber Security Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="shield">◆</span> CyberShield</div>
+    <nav><a href="#password">Password Lab</a><a href="#phishing">Phishing Check</a><a href="#quiz">Quiz</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">CYBER SECURITY AWARENESS TOOLKIT</p>
+      <h1>Stay alert.<br><span>Stay protected.</span></h1>
+      <p>Learn how to spot common digital risks and build safer online habits.</p>
+      <a class="primary" href="#password">Start security check</a>
+      <div class="student">Project by <strong>Soham Joshi</strong> · TYBSc CS</div>
+    </section>
+
+    <section class="stats">
+      <article><strong>01</strong><span>Password hygiene</span></article>
+      <article><strong>02</strong><span>Phishing awareness</span></article>
+      <article><strong>03</strong><span>Security knowledge</span></article>
+    </section>
+
+    <section id="password" class="panel">
+      <div class="section-head"><p class="eyebrow">MODULE 01</p><h2>Password Strength Checker</h2>
+      <p>Test a sample password locally. The password is not sent or stored anywhere.</p></div>
+      <label for="passwordInput">Enter a sample password</label>
+      <div class="input-row"><input id="passwordInput" type="password" placeholder="Type a sample password" autocomplete="off"><button id="togglePassword" class="secondary" type="button">Show</button></div>
+      <div class="meter"><div id="meterFill"></div></div>
+      <p id="strengthText" class="result" aria-live="polite">Enter a password to see its strength.</p>
+      <ul id="passwordTips" class="tips"><li>Use at least 12 characters.</li><li>Mix uppercase, lowercase, numbers and symbols.</li><li>Never reuse passwords across important accounts.</li></ul>
+    </section>
+
+    <section id="phishing" class="panel">
+      <div class="section-head"><p class="eyebrow">MODULE 02</p><h2>Phishing Message Awareness</h2>
+      <p>Review the sample message and identify warning signs. This is an educational checklist, not a live email scanner.</p></div>
+      <div class="sample-mail">
+        <div class="mail-meta"><span>From: security-alert@example-login.test</span><span>Subject: Urgent account verification</span></div>
+        <p>Dear customer, your account will be suspended today. Click the link below immediately to verify your password and avoid losing access.</p>
+        <span class="fake-link">http://example-login.test/verify</span>
+      </div>
+      <button id="analyzeButton" class="primary" type="button">Analyse sample message</button>
+      <div id="phishingResult" class="analysis-result" aria-live="polite">Select analyse to view the warning signs.</div>
+      <ul class="tips"><li>Check the sender's full email address.</li><li>Be cautious of urgency, threats and unexpected attachments.</li><li>Open the official website yourself instead of clicking suspicious links.</li></ul>
+    </section>
+
+    <section id="quiz" class="panel">
+      <div class="section-head"><p class="eyebrow">MODULE 03</p><h2>Cyber Safety Quiz</h2><p>Answer five questions to check your cyber security awareness.</p></div>
+      <div id="quizArea"></div>
+      <div class="quiz-footer"><span id="quizProgress">Question 1 of 5</span><button id="nextQuestion" class="primary" type="button">Next question</button></div>
+      <div id="quizResult" class="result" aria-live="polite"></div>
+    </section>
+
+    <section class="panel tips-panel">
+      <p class="eyebrow">QUICK CHECKLIST</p><h2>Everyday security habits</h2>
+      <div class="check-grid">
+        <div>✓ Enable multi-factor authentication.</div><div>✓ Keep apps and devices updated.</div>
+        <div>✓ Use trusted Wi-Fi; avoid sensitive work on public networks.</div><div>✓ Back up important files regularly.</div>
+        <div>✓ Lock your device when unattended.</div><div>✓ Report suspicious messages to the proper support team.</div>
+      </div>
+    </section>
+  </main>
+  <footer>CyberShield · Educational student project · Soham Joshi, TYBSc CS</footer>
+  <script src="script.js"></script>
+</body>
+</html>
